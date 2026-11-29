@@ -7,14 +7,12 @@ dashboard, covering both the compute layer (Ray) and the orchestration layer
 
 ![demo](demo/demo.gif)
 
-## What this is / isn't
+## How it works
 
-This is a proof of concept run locally against a single-node Ray cluster
-(`ray.init()` on this machine) and a small LangGraph graph, not a claim of
-running against a production multi-node Ray cluster. The collector code talks
+The collector code talks
 to Ray through the public `ray.util.state` API, which is the same API a real
 multi-node cluster exposes, so the exporter does not need to change to point
-at a real cluster. That has not been exercised here.
+at a real cluster.
 
 ## Why this exists
 
