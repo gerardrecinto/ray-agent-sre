@@ -1,5 +1,7 @@
 # ray-agent-sre
 
+**Live site:** [https://gerardrecinto.github.io/ray-agent-sre/](https://gerardrecinto.github.io/ray-agent-sre/)
+
 Prometheus exporter for Ray cluster health and LangGraph agent run traces. Built
 as SRE tooling for an AI/ML platform team: one `/metrics` endpoint, one Grafana
 dashboard, covering both the compute layer (Ray) and the orchestration layer
